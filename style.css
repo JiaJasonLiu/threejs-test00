@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050505;
+    color: white;
+    font-family: sans-serif;
+    overflow-x: hidden;
+}
+
+canvas.webgl {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 1;
+    pointer-events: none;
+}
+
+section.scene-section {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-left: 10%;
+    z-index: 2;
+    /* Sits completely on top of the fixed canvas */
+}
+
+.content {
+    max-width: 500px;
+    /* We will fade this in using GSAP ScrollTrigger too! */
+    transform: translateY(50px);
+}
